@@ -1,19 +1,19 @@
 const content = {
     ru: {
         shopText: 'Магазин плёнок',
-        shopLink: 'https://arsnails.ru',
+        shopLink: 'https://thenailwraps.com',
         instructionText: 'Инструкция по нанесению плёнок',
-        instructionLink: 'https://arsnails.ru/instruction',
+        instructionLink: 'https://thenailwraps.com/pages/how-to-apply-nail-wraps',
         courseText: 'Онлайн-курс "Плёнки"',
-        courseLink: 'https://academy.arsnails.ru'
+        courseLink: 'https://arsnails.com'
     },
     en: {
         shopText: 'Nail wraps shop',
-        shopLink: 'https://arsnails.com',
+        shopLink: 'https://thenailwraps.com',
         instructionText: 'How to apply nail wraps instruction',
-        instructionLink: 'https://arsnails.ru/howtouse',
+        instructionLink: 'https://thenailwraps.com/pages/how-to-apply-nail-wraps',
         courseText: '"Nail wraps" online course',
-        courseLink: 'https://academy.arsnails.ru'
+        courseLink: 'https://arsnails.com'
     }
 };
 
