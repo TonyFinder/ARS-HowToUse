@@ -28,6 +28,6 @@ ARS-HowToUse/
 
 ## Ссылки
 
-- Shop nail wraps: https://shop.pedicure-cabinet.ru
-- Online Course: https://pedicure-cabinet.ru
+- Shop nail wraps: https://thenailwraps.com
+- Online Course: https://arsnails.com
 
